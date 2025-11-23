@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+      integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"S
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+      integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+      crossorigin="anonymous"
+    ></script>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="section1">
+        <video src="https://www.pexels.com/download/video/3773486/" class="video-card" autoplay muted loop></video>
+    <div class="content">
+        <h1 class="head"><span class="fw-bold">"Transform"</span> Your Space, <span class="fw-bold">Elevate</span> Your Lifestyle</h1>
+        <p class="para">Beautiful interiors can change not just your home, but how you live and feel every day</p>
+        <button class="button" onclick="display('section2')">Book Now</button>
+    </div>
+    </div>
+
+    <div id="section2">
+       <div class="homepage-look m-0">
+            <div class="navbar-part">
+                <header class="Navtop text-white py-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-2">
+                    <img src="F-choice.png" alt="logo" class="logo-image">
+                </div> 
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search for products...">
+                        <button class="btn btn-info text-white">Search</button>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navcontainer py-2 ">
+        <div class="container d-flex">
+            <div>
+            <ul class="nav  ">
+                <li class="nav-item"><a class="nav-link" href="#">All</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="display('sectionviewdetails2')">Sofa set 5 seater</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="display('sectionviewdetails3')">dining table</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="display('sectionviewdetails8')">book-box</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="display('sectionviewdetails5')" >cupboards</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="display('sectionviewdetails6')">double beds</a></li>
+                
+            </ul>
+            </div>
+            <div class="text-end Contactus-buttonct  mb-2">
+                  <button class="order-button" onclick="display('sectioncontactus')">Contact Us</button>
+                </div>
+        </div>
+    </nav> 
+    <div class="firstpagepart">      <!-- this is homepage part cards--> 
+
+             <div class="container">
+    <div class="row">
+  <div class=" col-md-5 m-4 card d-flex flex-row justify-content-around">
+       <div class="img-card">
+       <img src="data:image/jpeg;base64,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" class="d-block w-100 home-image" height="288"  alt="...">
+       </div>
+       <div class="px-3 pt-2 boxtext">
+        <h2 class="fw-bold">Chaise Lounge Sofa </h2>
+        <span class="org-price">₹15,499 </span> <span class="fw-bold fs-5 text-danger">-24% </span><span class="fw-bold fs-3">₹13,499 </span>
+        <p>Your Loving Space, Office, Home, Living Room (Green)</p>
+       <p> <span class="fw-bold">Rating :</span> <span>★★★★☆</span></p>
+       <div class="text-end mr-4 mb-2">
+        <button class="viewbutton" onclick="display('sectionviewdetails1')">View More</button>
+        </div>
+       </div>
+  </div>
+  <div class=" col-md-5 m-4 card d-flex flex-row">
+       <div class="img-card">
+       <img src="https://m.media-amazon.com/images/I/61mea3NHzRL._SX679_.jpg" class="d-block w-100 home-image" height="288"  alt="...">
+       </div>
+       <div class="px-3 pt-2 boxtext">
+        <h2 class="fw-bold">Rosebell  Velvet Sofa Set</h2>
+        <span class="org-price">₹13,499 </span> <span class="fw-bold fs-5 text-danger">-31% </span><span class="fw-bold fs-3">₹9,999</span>
+        <p>Rosebell - 4 Seater L Shape Velvet Sofa Set(>Black)</p>
+       <p> <span class="fw-bold">Rating :</span> <span>★★★☆☆</span></p>
+       <div class="text-end mr-4 mb-2">
+        <button class="viewbutton" onclick="display('sectionviewdetails2')" >View More</button>
+        </div>
+       </div>
+  </div>
+  <div class=" col-md-5 m-4 card d-flex flex-row justify-content-around">
+       <div class="img-card">
+       <img src="https://m.media-amazon.com/images/I/81l7vqpfVwL._SX679_.jpg" class="d-block w-100 home-image" height="288"  alt="...">
+       </div>
+       <div class="px-3 pt-2 boxtext">
+        <h2 class="fw-bold">Dining Table Set with 4 Chairs</h2>
+        
+        <span class="org-price">₹17,799 </span> <span class="fw-bold fs-5 text-danger">-27% </span><span class="fw-bold fs-3">₹14,499 </span>
+        <p>olid Sheesham Wood Four Seater Dining Table Set with 4 Chairs </p>
+       <p> <span class="fw-bold">Rating :</span> <span>★★★★☆</span></p>
+       <div class="text-end mr-4 mb-2">
+        <button class="viewbutton" onclick="display('sectionviewdetails3')">View More</button>
+        </div>
+       </div>
+  </div>
+  <div class=" col-md-5 m-4 card d-flex flex-row">
+       <div class="img-card">
+            <img src="https://m.media-amazon.com/images/I/61pMohk3HDL._SX679_.jpg" class="d-block w-100 home-image" height="288"  alt="...">
+       </div>
+       <div class="px-3 pt-2 boxtext">
+        <h2 class="fw-bold">Dining Table Set with 4 Chairs </h2>
+        
+        <span class="org-price">₹9,499 </span> <span class="fw-bold fs-5 text-danger">-34% </span><span class="fw-bold fs-3">₹6,499 </span>
+        <p>MAMTA DECORATION Sheesham Wood 4 Seater</p>
+       <p> <span class="fw-bold">Rating :</span> <span>★★★★☆</span></p>
+       <div class="text-end mr-4 mb-2">
+        <button class="viewbutton" onclick="display('sectionviewdetails4')">View More</button>
+        </div>
+       </div>
+  </div>
+  <div class=" col-md-5 m-4 card d-flex flex-row">
+       <div class="img-card">
+            <img src="https://m.media-amazon.com/images/I/31dIObkq-2L._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 home-image" height="288"  alt="...">
+       </div>
+       <div class="px-3 pt-2 boxtext">
+        <h2 class="fw-bold">Happer Plastic Premium Multipurpose Wall </h2>
+       
+        <span class="org-price">₹9,499 </span> <span class="fw-bold fs-5 text-danger">-31% </span><span class="fw-bold fs-3">₹7,499 </span>
+        <p>Mounted Storage Cabinet with Mirror, Prime Look (White)</p>
+       <p> <span class="fw-bold">Rating :</span> <span>★★★☆☆</span></p>
+       <div class="text-end mr-4 mb-2">
+        <button class="viewbutton" onclick="display('sectionviewdetails5')">View More</button>
+        </div>
+       </div>
+  </div>
+  <div class=" col-md-5 m-4 card d-flex flex-row">
+       <div class="img-card">
+            <img src="https://m.media-amazon.com/images/I/71ZTqCLrckL._SX679_.jpg" class="d-block w-100 home-image" height="288"  alt="...">
+       </div>
+       <div class="px-3 pt-2 boxtext">
+        <h2 class="fw-bold">Wooden Double Bed Cot Palang Furniture</h2>
+        
+        <span class="org-price">₹28,499 </span> <span class="fw-bold fs-5 text-danger">-29% </span><span class="fw-bold fs-3">₹23,299 </span>
+        <p>STRATA FURNITURE Solid Sheesham Wood Queen Size Bed with Box Storage </p>
+       <p> <span class="fw-bold">Rating :</span> <span>★★★★★</span></p>
+       <div class="text-end mr-4 mb-2">
+        <button class="viewbutton" onclick="display('sectionviewdetails6')">View More</button>
+        </div>
+       </div>
+  </div>
+  <div class=" col-md-5 m-4 card d-flex flex-row">
+       <div class="img-card">
+            <img src="https://m.media-amazon.com/images/I/71jnhZ5R9kL._SX679_.jpg" class="d-block w-100 home-image" height="288"  alt="...">
+       </div>
+       <div class="px-3 pt-2 boxtext">
+        <h2 class="fw-bold">VIKI Furniture | Modular Kitchen Wall Cabinet – 4 Glass</h2>
+        
+        <span class="org-price">₹5,499 </span> <span class="fw-bold fs-5 text-danger">-28% </span><span class="fw-bold fs-3">₹3,399 </span>
+        <p>Space Saving Rack for Spices | DIY Home Storage Cupboard (Frosty White – 30D x 120W x 80H cm) </p>
+       <p> <span class="fw-bold">Rating :</span> <span>★★★★★</span></p>
+       <div class="text-end mr-4 mb-2">
+        <button class="viewbutton" onclick="display('sectionviewdetails7')">View More</button>
+        </div>
+       </div>
+  </div>
+  <div class=" col-md-5 m-4 card d-flex flex-row">
+       <div class="img-card">
+            <img src="https://m.media-amazon.com/images/I/91jG6v-ChPL._SL1500_.jpg" class="d-block w-100 home-image" height="288"  alt="...">
+       </div>
+       <div class="px-3 pt-2 boxtext">
+        <h2 class="fw-bold">DecoLogy Bookshelf for Home |Engineered Books Organizer</h2>
+        
+        <span class="org-price">₹3,499 </span> <span class="fw-bold fs-5 text-danger">-14% </span><span class="fw-bold fs-3">₹2,099 </span>
+        <p>DecoLogy Bookshelf for Home |Engineered Books Organizer </p>
+       <p> <span class="fw-bold">Rating :</span> <span>★★★★★</span></p>
+       <div class="text-end mr-4 mb-2">
+        <button class="viewbutton" onclick="display('sectionviewdetails8')">View More</button>
+        </div>
+       </div>
+  </div>
+  </div>
+  </div>
+
+
+</div>
+            <div class="text-end p-5 m-5">
+              <button class="buttton btn btn-dark" onclick="display('section1')">back</button>
+            </div>
+            </div>
+
+    </div>
+                                   <!--End of the homepage part-->
+ </div>
+<div id="sectionviewdetails1"> <!--Viewpage detailes ... start-->
+  <div class="container">
+    <div class="row">
+
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://homedecorlo.com/cdn/shop/products/51YTGS28JqS_2048x.jpg?v=1626155571" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoW1NSlMCKNySqYNbaX6O5nMKe_PYEck-ttj9lOwAu5XyeeeP-ZdhA-rC_MgTnbD84E3o&usqp=CAU" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRINb4yTNFnDSltsQcnJ9BNCpESvC0huU7aKZaWufVzBbrVboYfA8pXBZakJngWmfV_R8E&usqp=CAU" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">Velvet Right Arm Modern Chesterfield Chaise Lounge Sofa Couch for Your Loving Space, Office, Home, Living Room (Green) </h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-33%</span><span class="fw-bold fs-2">, ₹13,499</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★☆☆</span>
+
+                                    <br>
+                                    <br>
+                                     <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to cart<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+                                    <span class="fw-bold ">About item:  </span> <span class="note"> Note: Due to the different shooting environment, the lighting conditions are different, there may be slight color differences in the product, this is a normal phenomenon. Dimensions are measured by hand, there may be 2-3cm deviations
+Excellent Support: It is supported by a wooden frame, so it has excellent measuring capacity. LONG LASTING AT HOME: stool legs need to be installed by yourself</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                   
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/41sHkstxtaL._SX300_SY300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/61KDp7dmiaL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/71XCq3KOzUL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">DIVISHA HOMES 3 Seater Wooden Sofa Set – Comfortable Velvet Fabric Sofa with Ottoman, Perfect for Small Spaces - Green </h4> 
+ 
+                                    <br>
+                                     <span class="fw-bold "> <span class="text-danger fs-2">-25%</span><span class="fw-bold fs-2"> , ₹11,499</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold">Rating :</span><span class="fw-bold">★★★★☆</span>
+                                    <br>
+                                    <br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold ">About item:  </span> <span class="note"> Note:Modern & Stylish Design: The 3 seater Wooden Sofa offers a sleek, contemporary look with clean lines and elegant upholstery, perfect for any living room or lounge area.
+Space-Saving 3 seater: The 3 seater design optimizes seating space and fits perfectly in corners, making it ideal for small and medium-sized.Our furniture products are shot at location at FURNY studios and adhere to strict manufacturing processes and studios thos is best for product in this burget  Our furniture products are shot at location at FURNY studios and adhere to strict manufacturing processes and studios thos is best for product in this burget</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                   
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/51IHPWvCeLL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/61VBHV5eqbL._SL1100_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/41FzlLsa-SL._SL1100_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">FURNY Koreno 4 Seater L Shape Convertible Sofa Set for Living Room, 3 Seater & Ottoman Modular Sectional Couch for Small Space (Green)</h4> 
+ 
+                                    <br>
+                                     <span class="fw-bold "> <span class="text-danger fs-2">-36%</span><span class="fw-bold fs-2">, ₹8,999</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold">★★★☆☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold ">About item:  </span> <span class="note"> Note:  This is spaciously designed with larger depth to allow for broader seating and allowing complete relaxation until the thigh to provide with superb comfort with. The cushions you sit on are firm & Comfortable. This sofa is constructed featuring handpicked Premium fabric for a regal finish. Durable for long term use and held up by Strong legs that last a lifetime.</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                                    
+                        </div>
+                 </div>
+                 <div class="backbutton">
+                  <button class="buttton btn btn-dark" onclick="display('section2')">back</button>
+                 </div>
+          </div>
+    </div>
+       </div>
+<div id="sectionviewdetails2">
+  <div class="container">
+    <div class="row">
+
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/61mea3NHzRL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/41E+yrASi7L._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/51Kug-WzLXL._SL1500_.jpg" class="d-block w-100 image"  alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">Rosebell - 4 Seater Modular Sectional Couch for Small Space, Upholstery-Velvet Fabric</h4> 
+ 
+                                    <br>
+                                     <span class="fw-bold "> <span class="text-danger">-47%</span><span class="fw-bold fs-2">, ₹10,599</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+
+                                    <br>
+                                    <span class="fw-bold ">About item:  </span> <span class="note"> Note: Due to the different shooting environment, the lighting conditions are different, there may be slight color differences in the product, this is a normal phenomenon. Dimensions are measured by hand, there may be 2-3cm deviations
+Excellent Support: It is supported by a wooden frame, so it has excellent measuring capacity. LONG LASTING AT HOME: stool legs need to be installed by yourself</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/61x3s4dRP4L._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/51jiEK7YJkL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/5184ijZb7mL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">L Shape Convertible Sofa Set for Living Room Furniture Set, Modular Sectional Couch for Small Space, </h4> 
+ 
+                                    <br>
+                                   <span class="fw-bold "> <span class="text-danger fs-2">-23%</span><span class="fw-bold fs-2">, ₹9,899</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★☆☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: Sturdy Frame Construction – Built with solid wood and reinforced for long-term durability.
+Stylish & Durable Upholstery – Made with premium fabric/Velvet that's both elegant and easy to clean.</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/41ip8Kr4PcL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/516xRfGHQdL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/81hJb5vIXcL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">FURNY Lifestyle 3 Seater Fabric Sofa Set (Grey-Black) </h4> 
+ 
+                                    <br>
+                                     <span class="fw-bold "> <span class="text-danger fs-2">-48%</span><span class="fw-bold ">, ₹6,799</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-around">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: Primary Material: Timberwood, Upholstery Material: Fabric, Top Material: Wood ; Product Care: Vacuum: Vacuum regularly with a vacuum attachment ; Sunlight: Do not expose upholstered pieces to direct sunlight</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                                    
+                        </div>
+                 </div>
+                 <div class="backbutton">
+                  <button class="buttton btn btn-dark" onclick="display('section2')">back</button>
+                 </div>
+          </div>
+    </div>
+       </div>
+<div id="sectionviewdetails3">
+  <div class="container">
+    <div class="row">
+
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/419qQoGq77L._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/514Og3hR9dL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/411SfRl2pFL._SX679_.jpg" class="d-block w-100 image"  alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">MNA Solid Sheesham Wood Dining Table Set 4 Seater | Six Seater Dining Table </h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-47%</span><span class="fw-bold fs-2">, ₹7,599</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: Premium Sheesham Wood Build: The sheesham wood dining table 6 seater is crafted from high-quality Sheesham wood, ensuring durability and natural aesthetics. The dining table 6 seater wooden is resistant to wear and tear, making it a long-lasting addition to your home. The wooden dining table set of 6 brings a touch of timeless elegance to your space.
+Spacious Seating and Comfort: Designed for convenience, the dining table set of 6 seater comes with an ergonomically designed </span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/610847739PL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/51tmy55DjmL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/611WB4gsv6L._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">Madesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy Wooden </h4> 
+ 
+                                    <br>
+                                    ] <span class="fw-bold "> <span class="text-danger fs-2">-23%</span><span class="fw-bold fs-2">, ₹3,899</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold">Rating :</span><span class="fw-bold">★★★☆☆</span>
+                                    <br><br>
+                                     <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note:Madesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy Wooden Madesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy WoodenMadesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy WoodenMadesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy Wooden
+                                          Madesa 6 Seater Dining Set with Cushioned Seats Rectangular</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                   
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/81JQhRrbBZL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/81iORUYGSlL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/61om5SXEndL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">MoonWooden Sheesham Wooden Dining Table 6 Seater with White Cushion Chair </h4> 
+ 
+                                    <br>
+                                  <span class="fw-bold "> <span class="text-danger fs-2">-48%</span><span class="fw-bold fs-2">, ₹6,799</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: Primary Material: Timberwood, Upholstery Material: Fabric, Top Material: Wood ; Product Care: Vacuum: Vacuum regularly with a vacuum attachment ; Sunlight: Do not expose upholstered pieces to direct sunlight MoonWooden Sheesham Wooden Dining Table 6 Seater with White Cushion Chair MoonWooden Sheesham Wooden Dining Table 6 Seater with White Cushion Chair MoonWooden Sheesham Wooden Dining Table 6 Seater with White Cushion Chair</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                                    
+                        </div>
+                 </div>
+                 <div class="backbutton">
+                  <button class="buttton btn btn-dark" onclick="display('section2')">back</button>
+                 </div>
+          </div>
+    </div>
+       </div>
+<div id="sectionviewdetails4">
+  <div class="container">
+    <div class="row">
+
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/81nQBN0OF8L._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/61py4MHFJGL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/61wHzO+QvgL._SX679_.jpg" class="d-block w-100 image"  alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">CNC Solid Sheesham Wood Dining Table Set 6 Seater | Six Seater Dining Table </h4> 
+ 
+                                    <br>
+                                     <span class="fw-bold "> <span class="text-danger fs-2">-47%</span><span class="fw-bold fs-2">, ₹7,599</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg> </button>
+                                    </div>
+                                    
+                                    <br>
+                                    <br>
+                                    <span class="fw-bold ">About item:  </span> <span class="note"> Note: Premium Sheesham Wood Build: The sheesham wood dining table 6 seater is crafted from high-quality Sheesham wood, ensuring durability and natural aesthetics. The dining table 6 seater wooden is resistant to wear and tear, making it a long-lasting addition to your home. The wooden dining table set of 6 brings a touch of timeless elegance to your space.
+Spacious Seating and Comfort: Designed for convenience, the dining table set of 6 seater comes with an ergonomically designed </span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/610847739PL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/51BLWe8AE+L._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/611WB4gsv6L._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">Madesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy Wooden </h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-23%</span><span class="fw-bold fs-2">, ₹3,899</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★☆☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note:Madesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy Wooden Madesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy WoodenMadesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy WoodenMadesa 6 Seater Dining Set with Cushioned Seats Rectangular Table Top Sturdy Wooden
+                                          Madesa 6 Seater Dining Set with Cushioned Seats Rectangular</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/51c2zai5nDL.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/41MnmxIWgJL.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/61om5SXEndL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">MoonWooden Sheesham Wooden Dining Table 6 Seater with White Cushion Chair </h4> 
+ 
+                                    <br>
+                                   <span class="fw-bold "> <span class="text-danger fs-2">-48%</span><span class="fw-bold fs-2">, ₹6,799</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+                                    <br>
+                                    <span class="fw-bold ">About item:  </span> <span class="note"> Note: Primary Material: Timberwood, Upholstery Material: Fabric, Top Material: Wood ; Product Care: Vacuum: Vacuum regularly with a vacuum attachment ; Sunlight: Do not expose upholstered pieces to direct sunlight MoonWooden Sheesham Wooden Dining Table 6 Seater with White Cushion Chair MoonWooden Sheesham Wooden Dining Table 6 Seater with White Cushion Chair MoonWooden Sheesham Wooden Dining Table 6 Seater with White Cushion Chair</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                        </div>
+                 </div>
+                 <div class="backbutton">
+                  <button class="buttton btn btn-dark" onclick="display('section2')">back</button>
+                 </div>
+          </div>
+    </div>
+       </div>
+<div id="sectionviewdetails5">
+  <div class="container">
+    <div class="row">
+
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/51YbIrcSwQL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/61D1ELqp6LL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/7194r9sUbpL._SX679_.jpg" class="d-block w-100 image"  alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">PARASNATH Rich Look Bathroom Mirror Cabinet White Colour and Ample Storage Capacity</h4> 
+ 
+                                    <br>
+                                     <span class="fw-bold "> <span class="text-danger fs-2">-47%</span><span class="fw-bold fs-2">, ₹1,599</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: nnovative Craftsmanship: Built with durable plastic for longevity, this mirror cabinet offers a sleek white finish while ensuring robust performance and easy maintenance in everyday household use.
+Space Optimization: Ideal for compact settings, the strategically arranged compartments maximize available space while offering  </span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/61hQGlztGCL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/61JhPD2wvPL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/61JtQrb-xlL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">PARASNATH Rich Look Bathroom Mirror Cabinet White Colour and Ample Storage Capacity</h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-23%</span><span class="fw-bold fs-2">, ₹2,199</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note:Innovative Craftsmanship: Built with durable plastic for longevity, this mirror cabinet offers a sleek white finish while ensuring robust performance and easy maintenance in everyday household use.
+Space Optimization: Ideal for compact settings, the strategically arranged compartments maximize available space while</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/61GlGJ2s9FL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/61NcYchkBaL._SL1024_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/61s-C1iDl6L._SL1024_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">PARASNATH Beautiful New Look Bathroom Cabinet Nut Brown Colour</h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-38%</span><span class="fw-bold fs-2">, ₹1,799</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold">Rating :</span><span class="fw-bold">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: Material:Plastic, Color: Nut Brown Colour
+Product Dimensions: 54.61 x 34.26 x 12.7 cm | Size: 57.99 cm x 38 cm x 16.99 cm
+Mirror cabinet with Modiguard/Saint Gobain Mirror
+Attractive design. Elegant look. Durability</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                   
+                                    
+                        </div>
+                 </div>
+                 <div class="backbutton">
+                  <button class="buttton btn btn-dark" onclick="display('section2')">back</button>
+                 </div>
+          </div>
+    </div>
+       </div>
+<div id="sectionviewdetails6">
+  <div class="container">
+    <div class="row">
+
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/51Oadv3sLuL._SX300_SY300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/61IvzWV4UoL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/51hZ7Bv817L._SX679_.jpg" class="d-block w-100 image"  alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">DesignFit Engineered Wood Queen Size Bed with Box Storage | Wooden Double Bed Cot Palang </h4> 
+ 
+                                    <br>
+                                   <span class="fw-bold "> <span class="text-danger fs-2">-49%</span><span class="fw-bold fs-2">, ₹14,599</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold">Rating :</span><span class="fw-bold">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: Bed Dimensions: Length 220cm X Width 158cm X Height 98.5cm | Mattress Size: Queen (78x60 Inches - Not included) | Material:- Engineered Wood, Finish: Wenge Finish
+Box Storage for Convenience: The bed comes with an integrated box storage system, offering ample space to store extra bedding, </span>
+                                    <br>
+                                    <br>
+                                     
+                              
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/51JVbhhrUvL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/41-L-ZSpKOL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/41hFk796ThL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">Wakefit Bed | Queen (78 X 60) Engineered Wood Bed Hydraulic, </h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-23%</span><span class="fw-bold fs-2">, ₹13,899</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold">★★★☆☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note:Spacious Storage – This king size bed with hydraulic storage (1105L) and queen bed with hydraulic storage (920L) offer ample space to keep your home organized and clutter-free.
+Strong & Durable – Made with 18mm European-grade engineered wood, this wooden bed is 20% thicker than standard beds</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/41Fh+GmcBwL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/61rXshQJW0L._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/71+tQ4hM2aL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">Callas Trinity Queen Size Bed Engineered Wood with Box Modern Design  </h4> 
+ 
+                                    <br>
+                                     <span class="fw-bold "> <span class="text-danger fs-2">-48%</span><span class="fw-bold fs-2">, ₹16,799</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold">Rating :</span><span class="fw-bold">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: Functional built-in shelf on the headboard for storing books, alarm clocks, or decorative items.
+Built with high-density engineered wood that is moisture-resistant and long-lasting.Closed box-type base provides extra space to keep luggage, linens, or rarely-used items.</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                        </div>
+                 </div>
+                 <div class="backbutton">
+                  <button class="buttton btn btn-dark" onclick="display('section2')">back</button>
+                 </div>
+          </div>
+    </div>
+       </div>
+<div id="sectionviewdetails7">
+  <div class="container">
+    <div class="row">
+
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/41gmeJDvcPL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/71xweS+5twL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/71KsrBWJHoL._SX679_.jpg" class="d-block w-100 image"  alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">VIKI Furniture | Modular Kitchen Wall Cabinet – 4 Glass Door Cabinet </h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-49%</span><span class="fw-bold fs-2">, ₹1,599</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: Product Size: Kitchen Cabinet Dimensions – 80 cm (H) x 120 cm (W) x 30 cm (D) Compact design with a depth of 30cm, a spacious width of 120cm, and a tall height of 80cm, creating a functional and stylish Kitchen area.
+MATERIALS USED : We utilize termite, borer and scratch resistant boards from Associate Decor, India's largest particle board manufacturing unit.  </span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/51Y3H7Me6CL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/71XPf7ZeQeL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/61eBcUZ6koL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">SPYDER CRAFT Matte Finish EA116 Wall Mounted Kitchen Cabinet Multi-Purpose </h4> 
+ 
+                                    <br>
+                                     <span class="fw-bold "> <span class="text-danger fs-2">-33%</span><span class="fw-bold fs-2">, ₹1,899</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold">Rating :</span><span class="fw-bold">★★★☆☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note:Primary Material: Engineered Wood - Particle Board with Laminate Finish: Matte Wood Grain, Environment friendly, High Density High Moisture Resistance Boards are being manufactured with Hard Wood.
+Ideal For Indoor Wall Mounted Shelves, Water resistance, Affordable, Versality, Smooth Surface, Durable, Low Weight, Environment friendly,</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                    
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/41EIVnq3bVL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/51xA44CIwPL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/31yYxfnrvtL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">SPYDER CRAFT Engineered Wood Matte Finish EA120 Wall Mounted Kitchen Cabinet  </h4> 
+ 
+                                    <br>
+                                  <span class="fw-bold "> <span class="text-danger fs-2">-48%</span><span class="fw-bold fs-2">, ₹1,799</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold">Rating :</span><span class="fw-bold">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note: primary Material: Engineered Wood - Particle Board with Laminate Finish: Matte Wood Grain, Environment friendly, High Density High Moisture Resistance Boards are being manufactured with Hard Wood.
+♻️ Ideal For Indoor Wall Mounted Shelves, Water resistance, Affordable, Versality,</span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                                   
+                                    
+                        </div>
+                 </div>
+                 <div class="backbutton">
+                  <button class="buttton btn btn-dark" onclick="display('section2')">back</button>
+                 </div>
+          </div>
+    </div>
+       </div>
+<div id="sectionviewdetails8">
+  <div class="container">
+    <div class="row">
+
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/81fIwg1ztrL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/41hpI29IhWL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/71BHazqjIoL._SX679_.jpg" class="d-block w-100 image"  alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">ABOUT SPACE Wooden Book Rack - 3 Tier Storage Cabinet for Living Room</h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-39%</span><span class="fw-bold fs-2">, ₹1,599</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold ">About item:  </span> <span class="note"> Note: BOOK SHELF for HOME: Furnish your home with ABOUT SPACE modern book cabinet with 3 doors for storage and a flat space for display ensures stability and durability that will last you a lifetime. Its slim and elegant design will surely add a modern vibe to any decor.
+MATERIAL & DIMENSION: The multipurpose book stand is made of engineered </span>
+                                    <br>
+                                    <br>
+                                     
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/51XWaCbAjTL._SY300_SX300_QL70_FMwebp_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/71eXzl8HfiL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/81BaBjtyXAL._SX679_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">Lukzer 3 Layer Engineered Wood Multipurpose Rack Bookshelf Storage  </h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-23%</span><span class="fw-bold fs-2">, ₹2,899</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold">Rating :</span><span class="fw-bold">★★★☆☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold">About item:  </span> <span class="note"> Note:📓 Engineered Wood Construction: Engineered wood is durable and less prone to warping compared to solid wood, making the rack sturdy and long-lasting.
+📓 Multi-layer Design: It has three layers or shelves, which provide ample space for organizing books, decorative items, or other belongings.</span>
+                                    <br>
+                                    <br>
+
+                        </div>
+                 </div>
+         <div class="courosel-card  col-4 shadow-lg p-3 mb-5 bg-body rounded">
+        
+                      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                               <ol class="carousel-indicators">
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                                     <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                                </ol>
+                            <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                          <img src="https://m.media-amazon.com/images/I/71FT9rnfQHL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                          <img src="https://m.media-amazon.com/images/I/71VvwWf6dKL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                         <img src="https://m.media-amazon.com/images/I/71rx8QB6XhL._SL1500_.jpg" class="d-block w-100 image" alt="...">
+                                    </div>
+                            </div>
+                                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                                    </a>
+                                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                                     </a>
+                       </div>
+                       <div class="imagetext">
+                                    <h3 class="heading-part">ABOUT SPACE Bookshelf for Home - 4 Tier Books Rack for Study Room</h4> 
+ 
+                                    <br>
+                                    <span class="fw-bold "> <span class="text-danger fs-2">-56%</span><span class="fw-bold fs-2">, ₹1,099</span>  (All tax incluted)</span>
+                                    <br>
+
+                                    <span class="fw-bold ">Rating :</span><span class="fw-bold ">★★★★☆</span>
+                                    <br><br>
+                                    <div class="buttonbox d-flex flex-row justify-content-end">
+                                    <button class="order-button" onclick="display('sectionaddress')">buy now</button>
+                                    <button class="addorder-button">Add to Bag <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-fill" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4z"/>
+</svg></button>
+                                    </div>
+                                    <br>
+
+
+                                    <br>
+                                    <span class="fw-bold ">About item:  </span> <span class="note"> Note: BOOK STORAGE RACK: Furnish your living room with ABOUT SPACE modern 4-tier vertical wooden book rack for study room ensures stability and durability that will last you a lifetime. Its slim and elegant design will surely add a contemporary vibe to any decor. The book stand shelf is made of engineered wood for stability & durability with foot pad </span>
+                                    <br>
+                                    <br>
+                                     
+                                    
+                  
+                                    
+                        </div>
+                 </div>
+                 <div class="backbutton">
+                  <button class="buttton btn btn-dark" onclick="display('section2')">back</button>
+                 </div>
+          </div>
+    </div>
+       </div>
+     
+
+
+
+       
+  <div id="sectionaddress">
+
+          <div class="applicatonpart shadow-lg p-3 mb-5 bg-body rounded">
+               <div class="applicationheadingpart text-center">
+                    <h3 class="bg-dark text-light">Address Detailes</h3>
+                </div>
+        <br>
+                    <div class="mb-3">
+                        <h5>Full Name </h5>
+                         <input type="text" placeholder="enter your full name" class="inputitem">
+                    </div>
+                   <div class="mb-3">
+                          <h5>Email </h5>
+                          <input type="email" placeholder="enter your email ID" class="inputitem">
+                  </div>
+                   <div class="mb-3">
+                       <h5>Mobile Number</h5>
+                        <input type="TEXT"  id="phone"   name="phone"   pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"  required placeholder="enter your mobile number" />
+                    </div>
+     <br>
+                    <div class="mb-3">
+                         <h5>payment option</h5>
+                                  <select name="payment" id="paymentid" class="paymentselector">
+                                         <option value="upi" class="option">Select your payment option</option>
+                                         <option value="upi"  class="option">payment by UPI</option>
+                                        <option value="upi"  class="option">payment by credit card</option>
+
+
+                                  </select>
+       <br>
+      <br>
+             <address>
+                  <h4>Delivery address</h4>
+                   <input type="textarea" class="textaddress" placeholder="enter delivery address ">
+             </address>
+      <div class="text-center">
+               <button class="confirmbutton" onclick="display('section2')">confirm</button>
+        </div>
+      </div>
+      
+    </div>
+
+</div>
+<div class="contact-Us " id="sectioncontactus" >
+
+<div class="container bookings shadow-lg p-3 mb-5 bg-white rounded " >
+            <div class="text-center">
+            <span class="fw-bold fs-2">Contact Us</span> 
+              <span class="close-icon" onclick="display('section2')" ><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-x-circle" viewBox="0 0 16 16">
+  <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/>
+  <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
+</svg></span>
+            </div>
+            <br>
+            <hr>
+                <div class="form-row">
+
+                    <label class="fw-bold">Name</label>
+                    <input type="text" id="name" placeholder="Your full name" required>
+                </div>
+                <div class="form-row">
+                    <label class="fw-bold" >Phone</label>
+                    <input type="tel" id="phone" placeholder="98765 43210" required>
+                </div>
+                <div class="form-row">
+                    <label class="fw-bold">Location</label>
+                    <select id="locSelect" required>
+                        <option value="">Select Location</option>
+                        <option value="">Hyderabad</option>
+                        <option value="">Benguluru</option>
+                        <option value=""> Delhi</option>
+                        <option value="">Mumbai</option>
+
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label class="fw-bold">Need info on</label>
+                    <select id="budgetSelect" required>
+                        <option value="">Select item</option>
+                        <option value="under-30">Sofas</option>
+                        <option value="30-50">Book-box</option>
+                        <option value="50-80">Dinning-tabels</option>
+                        <option value="80-plus">Doubel Bed</option>
+                        <option value="80-plus">Cupboards</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label class="fw-bold">Message</label>
+                    <textarea id="message" rows="3" placeholder="Any preferences?"></textarea>
+                </div>
+                <div class="text-center">
+                <button class="btn b2 Request-button" type="submit">Request Callback</button>
+                </div>
+          
+        </div>
+
+
+
+
+</div>
+    <script
+      type="text/javascript"
+      src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"
+    ></script>
+</body>
+</html>
